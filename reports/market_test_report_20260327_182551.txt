@@ -1,0 +1,401 @@
+================================================================================
+COMPREHENSIVE MARKET DATA TEST REPORT
+Generated: 2026-03-27 18:25:51
+================================================================================
+
+SUMMARY
+--------------------------------------------------------------------------------
+Indonesia Stocks: 10/10 successful
+Cryptocurrency:   9/9 successful
+US Stocks:        10/10 successful
+TOTAL:            29/29 successful
+
+================================================================================
+INDONESIAN STOCKS
+================================================================================
+
+Symbol: BBCA.JK
+Name: Bank Central Asia (BCA)
+Status: SUCCESS
+Current Price: 6700.0
+Currency: IDR
+Exchange: JKT
+Volume: 283556500
+Market Cap: 824187312668672
+52W High: 9800.0
+52W Low: 6375.0
+Data Available: 5 days (latest: 2026-03-27)
+--------------------------------------------------------------------------------
+
+Symbol: BBRI.JK
+Name: Bank Rakyat Indonesia (BRI)
+Status: SUCCESS
+Current Price: 3420.0
+Currency: IDR
+Exchange: JKT
+Volume: 207067900
+Market Cap: 518331752775680
+52W High: 4450.0
+52W Low: 3290.0
+Data Available: 5 days (latest: 2026-03-27)
+--------------------------------------------------------------------------------
+
+Symbol: BMRI.JK
+Name: Bank Mandiri
+Status: SUCCESS
+Current Price: 4760.0
+Currency: IDR
+Exchange: JKT
+Volume: 73158700
+Market Cap: 444266652368896
+52W High: 5575.0
+52W Low: 4010.0
+Data Available: 5 days (latest: 2026-03-27)
+--------------------------------------------------------------------------------
+
+Symbol: TLKM.JK
+Name: Telkom Indonesia
+Status: SUCCESS
+Current Price: 3050.0
+Currency: IDR
+Exchange: JKT
+Volume: 72337500
+Market Cap: 302139775647744
+52W High: 3990.0
+52W Low: 2050.0
+Data Available: 5 days (latest: 2026-03-27)
+--------------------------------------------------------------------------------
+
+Symbol: ASII.JK
+Name: Astra International
+Status: SUCCESS
+Current Price: 6125.0
+Currency: IDR
+Exchange: JKT
+Volume: 32993200
+Market Cap: 246309009227776
+52W High: 7475.0
+52W Low: 4400.0
+Data Available: 5 days (latest: 2026-03-27)
+--------------------------------------------------------------------------------
+
+Symbol: UNVR.JK
+Name: Unilever Indonesia
+Status: SUCCESS
+Current Price: 1860.0
+Currency: IDR
+Exchange: JKT
+Volume: 20510900
+Market Cap: 70645090091008
+52W High: 2840.0
+52W Low: 1125.0
+Data Available: 5 days (latest: 2026-03-27)
+--------------------------------------------------------------------------------
+
+Symbol: BBNI.JK
+Name: Bank Negara Indonesia (BNI)
+Status: SUCCESS
+Current Price: 3900.0
+Currency: IDR
+Exchange: JKT
+Volume: 76824500
+Market Cap: 145301511864320
+52W High: 4730.0
+52W Low: 3610.0
+Data Available: 5 days (latest: 2026-03-27)
+--------------------------------------------------------------------------------
+
+Symbol: GOTO.JK
+Name: GoTo Gojek Tokopedia
+Status: SUCCESS
+Current Price: 51.0
+Currency: IDR
+Exchange: JKT
+Volume: 2800261100
+Market Cap: 54162519752704
+52W High: 87.0
+52W Low: 51.0
+Data Available: 5 days (latest: 2026-03-27)
+--------------------------------------------------------------------------------
+
+Symbol: AMMN.JK
+Name: Amman Mineral
+Status: SUCCESS
+Current Price: 4850.0
+Currency: IDR
+Exchange: JKT
+Volume: 18268600
+Market Cap: 351713328365568
+52W High: 9225.0
+52W Low: 4500.0
+Data Available: 5 days (latest: 2026-03-27)
+--------------------------------------------------------------------------------
+
+Symbol: ADRO.JK
+Name: Adaro Energy
+Status: SUCCESS
+Current Price: 2540.0
+Currency: IDR
+Exchange: JKT
+Volume: 33994400
+Market Cap: 73153250328576
+52W High: 2600.0
+52W Low: 1600.0
+Data Available: 5 days (latest: 2026-03-27)
+--------------------------------------------------------------------------------
+
+================================================================================
+CRYPTOCURRENCY
+================================================================================
+
+Symbol: BTC-USD
+Name: Bitcoin
+Status: SUCCESS
+Current Price: 66651.171875
+Currency: USD
+Exchange: CCC
+Volume: 43612196864
+Market Cap: 1333226242048
+52W High: 126198.07
+52W Low: 60074.203
+Data Available: 5 days (latest: 2026-03-27)
+--------------------------------------------------------------------------------
+
+Symbol: ETH-USD
+Name: Ethereum
+Status: SUCCESS
+Current Price: 1993.9971923828125
+Currency: USD
+Exchange: CCC
+Volume: 19500607488
+Market Cap: 240658546688
+52W High: 4953.733
+52W Low: 1386.7993
+Data Available: 5 days (latest: 2026-03-27)
+--------------------------------------------------------------------------------
+
+Symbol: BNB-USD
+Name: Binance Coin
+Status: SUCCESS
+Current Price: 610.5775756835938
+Currency: USD
+Exchange: CCC
+Volume: 1655413504
+Market Cap: 83256721408
+52W High: 1370.546
+52W Low: 522.71576
+Data Available: 5 days (latest: 2026-03-27)
+--------------------------------------------------------------------------------
+
+Symbol: XRP-USD
+Name: Ripple
+Status: SUCCESS
+Current Price: 1.3352899551391602
+Currency: USD
+Exchange: CCC
+Volume: 2417483264
+Market Cap: 81912807424
+52W High: 3.65021
+52W Low: 1.13346
+Data Available: 5 days (latest: 2026-03-27)
+--------------------------------------------------------------------------------
+
+Symbol: ADA-USD
+Name: Cardano
+Status: SUCCESS
+Current Price: 0.24716973304748535
+Currency: USD
+Exchange: CCC
+Volume: 545973440
+Market Cap: 8921947136
+52W High: 1.016464
+52W Low: 0.226238
+Data Available: 5 days (latest: 2026-03-27)
+--------------------------------------------------------------------------------
+
+Symbol: SOL-USD
+Name: Solana
+Status: SUCCESS
+Current Price: 83.29694366455078
+Currency: USD
+Exchange: CCC
+Volume: 4178515712
+Market Cap: 47677210624
+52W High: 253.2099
+52W Low: 68.69182
+Data Available: 5 days (latest: 2026-03-27)
+--------------------------------------------------------------------------------
+
+Symbol: DOGE-USD
+Name: Dogecoin
+Status: SUCCESS
+Current Price: 0.08996333181858063
+Currency: USD
+Exchange: CCC
+Volume: 1029782400
+Market Cap: 15230242816
+52W High: 0.305642
+52W Low: 0.081573
+Data Available: 5 days (latest: 2026-03-27)
+--------------------------------------------------------------------------------
+
+Symbol: DOT-USD
+Name: Polkadot
+Status: SUCCESS
+Current Price: 1.2823725938796997
+Currency: USD
+Exchange: CCC
+Volume: 194459008
+Market Cap: 2149778176
+52W High: 5.366211
+52W Low: 1.130321
+Data Available: 5 days (latest: 2026-03-27)
+--------------------------------------------------------------------------------
+
+Symbol: AVAX-USD
+Name: Avalanche
+Status: SUCCESS
+Current Price: 8.716479301452637
+Currency: USD
+Exchange: CCC
+Volume: 276831488
+Market Cap: 3763531520
+52W High: 35.91024
+52W Low: 7.700238
+Data Available: 5 days (latest: 2026-03-27)
+--------------------------------------------------------------------------------
+
+================================================================================
+US STOCKS
+================================================================================
+
+Symbol: AAPL
+Name: Apple Inc.
+Status: SUCCESS
+Current Price: 252.89
+Currency: USD
+Exchange: NMS
+Volume: 41331888
+Market Cap: 3716958388224
+52W High: 288.62
+52W Low: 169.21
+Data Available: 5 days (latest: 2026-03-26)
+--------------------------------------------------------------------------------
+
+Symbol: MSFT
+Name: Microsoft Corporation
+Status: SUCCESS
+Current Price: 365.97
+Currency: USD
+Exchange: NMS
+Volume: 36436874
+Market Cap: 2720027377664
+52W High: 555.45
+52W Low: 344.79
+Data Available: 5 days (latest: 2026-03-26)
+--------------------------------------------------------------------------------
+
+Symbol: GOOGL
+Name: Alphabet (Google)
+Status: SUCCESS
+Current Price: 280.92
+Currency: USD
+Exchange: NMS
+Volume: 38906505
+Market Cap: 3398289588224
+52W High: 349.0
+52W Low: 140.53
+Data Available: 5 days (latest: 2026-03-26)
+--------------------------------------------------------------------------------
+
+Symbol: AMZN
+Name: Amazon.com Inc.
+Status: SUCCESS
+Current Price: 207.54
+Currency: USD
+Exchange: NMS
+Volume: 45915765
+Market Cap: 2227925417984
+52W High: 258.6
+52W Low: 161.38
+Data Available: 5 days (latest: 2026-03-26)
+--------------------------------------------------------------------------------
+
+Symbol: NVDA
+Name: NVIDIA Corporation
+Status: SUCCESS
+Current Price: 171.24
+Currency: USD
+Exchange: NMS
+Volume: 182162282
+Market Cap: 4161988460544
+52W High: 212.19
+52W Low: 86.62
+Data Available: 5 days (latest: 2026-03-26)
+--------------------------------------------------------------------------------
+
+Symbol: TSLA
+Name: Tesla Inc.
+Status: SUCCESS
+Current Price: 372.11
+Currency: USD
+Exchange: NMS
+Volume: 54835418
+Market Cap: 1396317356032
+52W High: 498.83
+52W Low: 214.25
+Data Available: 5 days (latest: 2026-03-26)
+--------------------------------------------------------------------------------
+
+Symbol: META
+Name: Meta Platforms (Facebook)
+Status: SUCCESS
+Current Price: 547.54
+Currency: USD
+Exchange: NMS
+Volume: 34368583
+Market Cap: 1385032712192
+52W High: 796.25
+52W Low: 479.8
+Data Available: 5 days (latest: 2026-03-26)
+--------------------------------------------------------------------------------
+
+Symbol: BRK-B
+Name: Berkshire Hathaway
+Status: SUCCESS
+Current Price: 475.27
+Currency: USD
+Exchange: NYQ
+Volume: 3757902
+Market Cap: 1025096024064
+52W High: 542.07
+52W Low: 455.19
+Data Available: 5 days (latest: 2026-03-26)
+--------------------------------------------------------------------------------
+
+Symbol: JPM
+Name: JPMorgan Chase
+Status: SUCCESS
+Current Price: 291.66
+Currency: USD
+Exchange: NYQ
+Volume: 5374603
+Market Cap: 786616483840
+52W High: 337.25
+52W Low: 202.16
+Data Available: 5 days (latest: 2026-03-26)
+--------------------------------------------------------------------------------
+
+Symbol: V
+Name: Visa Inc.
+Status: SUCCESS
+Current Price: 305.53
+Currency: USD
+Exchange: NYQ
+Volume: 7636034
+Market Cap: 589073940480
+52W High: 375.51
+52W Low: 297.03
+Data Available: 5 days (latest: 2026-03-26)
+--------------------------------------------------------------------------------
+

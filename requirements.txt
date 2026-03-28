@@ -1,0 +1,17 @@
+# Python Dependencies for Backtest Trading Strategy App
+
+# Core dependencies
+streamlit>=1.30.0
+yfinance>=0.2.30
+pandas>=2.0.0
+numpy>=1.24.0
+plotly>=5.17.0
+
+# MongoDB dependencies
+pymongo>=4.5.0
+dnspython>=2.4.0
+python-dotenv>=1.0.0
+
+# Optional: for additional features
+backtesting>=0.3.3
+requests>=2.31.0
